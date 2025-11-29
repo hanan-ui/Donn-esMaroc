@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script src="https://unpkg.com/d3@5.6.0/dist/d3.min.js"></script>
+    <script src="https://unpkg.com/topojson@3.0.2/dist/topojson.min.js"></script>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+      }
+
+      .region {
+        fill: brown;
+        opacity: 0.88;
+        stroke: #fff;
+        stroke-width: 0.5px;
+        cursor: pointer;
+      }
+
+      .region:hover {
+        opacity: 0.5;
+      }
+
+      .container {
+        position: absolute;
+        left: 50%;
+        margin-top: 20px;
+        transform: translate(-50%, 0);
+      }
+
+      #info-box {
+        position: absolute;
+        top: 50px;
+        right: 50px;
+        background-color: rgba(255, 255, 255, 0.9);
+        border: 1px solid #aaa;
+        border-radius: 8px;
+        padding: 10px 15px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        display: none;
+        width: 250px;
+      }
+
+      #info-box h3 {
+        margin: 0 0 10px 0;
+        font-size: 18px;
+        color: brown;
+      }
+    </style>
+
+    <title>Carte interactive du Maroc</title>
+  </head>
+  <body>
+    <div class="container">
+      <svg></svg>
+    </div>
+
+    <div id="info-box">
+      <h3 id="region-name">Région</h3>
+      <p id="population"></p>
+      <p id="chomage"></p>
+      <p id="activite"></p>
+      <p id="urbanisation"></p>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
